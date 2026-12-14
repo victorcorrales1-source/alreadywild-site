@@ -28,3 +28,7 @@ footer{padding-top:32px;padding-bottom:48px;border-top:1px solid var(--line);fon
 .card .more{margin-top:auto}
 .list{max-width:40em;padding-left:1.2em}
 .notice{font-size:.8rem;color:#4a5750;max-width:36em}
+
+/* Q-1239 */
+.signup-mid{max-width:36em;background:#f6f1e4;border-left:4px solid var(--clay);padding:.7rem 1rem;border-radius:6px}
+.signup .promise{font-weight:600;max-width:36em;margin-bottom:.4rem}
