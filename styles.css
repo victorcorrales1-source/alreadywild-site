@@ -18,6 +18,7 @@ footer{padding-top:32px;padding-bottom:48px;border-top:1px solid var(--line);fon
 /* Eye of Eden signup: EmailOctopus form in brand colours, aligned with the text (GM 11-20) */
 .signup .form-container{margin-left:0!important;padding-left:0!important}
 .signup .emailoctopus-form-row{margin-left:0!important}
+.signup input[aria-label="Source"],.signup .emailoctopus-form-row:has(input[aria-label="Source"]){display:none!important}
 .signup input.btn-primary{background:var(--clay)!important;border-color:var(--clay)!important;color:#fff!important;font:600 1rem sans-serif!important;border-radius:8px!important;margin-left:0!important}
 .signup input.btn-primary:hover{filter:brightness(.92)}
 .signup .form-control{border-radius:8px!important}

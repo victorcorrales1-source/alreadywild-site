@@ -9,8 +9,8 @@
   function fill() {
     var els = sec.querySelectorAll("input,select,textarea"), done = false;
     for (var i = 0; i < els.length; i++) {
-      var n = (els[i].name || "") + " " + (els[i].id || "");
-      if (/source/i.test(n) && els[i].type !== "submit") { els[i].value = tag; done = true; }
+      var n = (els[i].name || "") + " " + (els[i].id || "") + " " + (els[i].getAttribute("aria-label") || "") + " " + (els[i].placeholder || "");
+      if (/source/i.test(n) && els[i].type !== "submit") { els[i].value = tag; done = true; var r = els[i].closest(".emailoctopus-form-row") || els[i].parentNode; r.style.display = "none"; }
     }
     return done;
   }
