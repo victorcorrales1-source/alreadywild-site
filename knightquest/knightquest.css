@@ -6,3 +6,11 @@ body.kq{background:#fff8e8}
 .kq .signup input.btn-primary{background:#258350!important;border-color:#258350!important}
 .kq .notice{font-size:.8rem;color:#4a5750;max-width:36em}
 .kq footer p{margin:.2em 0}
+.kq .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:32px;align-items:start}
+.kq figure{margin:0}
+.kq .shot img{width:100%;height:auto;display:block;border-radius:18px;border:3px solid #ffc83d}
+.kq figcaption{margin-top:8px;font-size:.95rem}
+.kq .lessons{columns:2;column-gap:32px;padding-left:1.4em}.kq .lessons li{break-inside:avoid}
+.kq .cast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;text-align:center}
+.kq .cast img{height:300px;width:100%;object-fit:contain;object-position:bottom}
+@media (max-width:640px){.kq .split{grid-template-columns:1fr}.kq .shot{max-width:300px;margin:0 auto}.kq .lessons{columns:1}.kq .cast{grid-template-columns:1fr;max-width:320px;margin:0 auto}.kq .cast img{height:220px}}
